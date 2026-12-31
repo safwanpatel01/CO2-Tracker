@@ -36,9 +36,9 @@ public class Main {
         double totalCo2Kg = commuteCo2Kg + homeCo2Kg;
 
         System.out.println("\nYearly Summary:");
-        System.out.printf("Commute to Uni: %.2f kg CO2 (%.1f km)\n", commuteCo2Kg, totalCommuteKm);
-        System.out.printf("Trips Home:     %.2f kg CO2 (%.1f km)\n", homeCo2Kg, totalHomeKm);
-        System.out.printf("TOTAL YEARLY:   %.2f kg CO2 (%.1f km)\n", totalCo2Kg, totalCommuteKm + totalHomeKm);
+        System.out.printf("Commute to Uni: %.2f kg CO2 (%.1f km)%n", commuteCo2Kg, totalCommuteKm);
+        System.out.printf("Trips Home:     %.2f kg CO2 (%.1f km)%n", homeCo2Kg, totalHomeKm);
+        System.out.printf("TOTAL YEARLY:   %.2f kg CO2 (%.1f km)%n", totalCo2Kg, totalCommuteKm + totalHomeKm);
 
         sc.close();
     }
