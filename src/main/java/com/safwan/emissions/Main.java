@@ -45,7 +45,7 @@ public class Main {
 // Calculates total distance and CO2 across all different transports used in a trip
     private static double[] calculateTripEmission(
             Scanner scanner, EmissionCalculator calculator, String tripName, int roundTripMultiplier) {
-        System.out.print("How many different transports do you use for one-way " + tripName + "? ");
+        System.out.print("How many different transports do you use for one-way " + tripName + "? ")
         int numTransports = scanner.nextInt();
 
         double totalKm = 0.0;
